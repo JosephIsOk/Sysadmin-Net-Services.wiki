@@ -10,6 +10,10 @@ For this lab, I spent time setting up my virtual machines by configuring the rig
 
 This helped to show whether the site is a) valid (existing) and b) can accept requests from my device. 
 
+### Tracert Commands
+
+The following website helped me out a lot learning about different possible commands I could do with Tracert. [Click Here](https://www.lifewire.com/tracert-command-2618101)
+
 ## Issues
 
 The biggest issue I had when doing this assignment was setting up the TCP/IP (as in navigating to there). I created an entire separate section detailing how to get to it. [Click Here](https://github.com/JosephIsOk/Sysadmin-Net-Services/wiki/Internet-Protocol-Version-4-(TCP-IPv4)-Properties)

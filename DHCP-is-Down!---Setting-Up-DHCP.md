@@ -2,6 +2,11 @@
 
 For this activity, I temporarily set the internet access to static (so that way my client could still be connected while I'm fixing the DHCP server), added roles to server FS01 via server manager (both getting DHCP installed as well as installing remote access features). Then manually setting up the DHCP via typing in the required details for DNS, Gateway and Scope.
 
+## Temporary Fix - Setting Internet to Static
+
+To do so, right click your network -> Open Network and Internet Settings -> Change Adaptor Options -> (Right click the internet you want to set to static) select properties -> Click on Internet Protocol Version 4 and select properties ->  
+select Use the Following IP address and Use the Following DNS server addresses and fill out the empty boxes. Once done hit "OK" and you should now be using a static address.
+
 ## Getting things Installed
 
 To make sure you have DHCP installed to the server, go into server manager -> DHCP -> right click the server you want to check -> select "Add Roles and Features":
@@ -24,4 +29,14 @@ Once you know things are installed, in the server manager -> DHCP, right click t
 
 ![showcase3](https://user-images.githubusercontent.com/70912131/159520571-8ae80449-4fc8-44b3-b06a-6dd5d92480a7.PNG)
 
+### Setting up a Scope
+
+The following article was really helpful to me when it came to setting up a scope. It's easy to understand/follow: [Click Here!](https://adamtheautomator.com/dhcp-scope/)
+
+### Setting up a Default Gateway
+
+In order to add a default gateway for DHCP, expand the scope tree and right click scope options -> configure options.
+Select 003 router and type in the default gateway address you want to set the DHCP to.
+
+Source: [Click Here!](https://www.pctips3000.com/add-default-gateway-information-to-dhcp-in-windows-server-2008/)
 
